@@ -11,7 +11,8 @@ Khi người dùng mở repository này trong **Antigravity** và hỏi về m�
 - **Nguồn cấp:** `19V–24V DC`, dòng `5A–8A`.
 
 ## 2. Quy tắc DSP & Phần mềm (quan trọng)
-- Luôn dùng [`configs/MS140v2_dynamic_eq.ini`](configs/MS140v2_dynamic_eq.ini) (`effect_version = 3.3.2`) để import vào `ACPWorkbench.exe` (`V2.39.9`). **Không** dùng file `ACPWorkbench.ini` đi kèm trong bộ cài (`effect_version = 2.42.0`).
+- Luôn dùng [`configs/MS140v2_dynamic_eq.ini`](configs/MS140v2_dynamic_eq.ini) (preset gốc) hoặc [`configs/MS140v2_punchy_bass_sweet_vocal.ini`](configs/MS140v2_punchy_bass_sweet_vocal.ini) (preset tùy biến Punchy Bass – Sweet Vocal, `effect_version = 3.3.2`) để import vào `ACPWorkbench.exe` (`V2.39.9`). **Không** dùng file `ACPWorkbench.ini` đi kèm trong bộ cài (`effect_version = 2.42.0`).
+- **Tuyệt đối không** sửa các phần phần cứng/chiết áp/cổng (`0x00–0x0d`, `0x80`, `0x9b–0x9f`, `0xfc`) khi chuyển preset từ mạch khác sang.
 - **Không chỉnh biểu đồ `MUSIC EQ OUT`** (`0x96`) vì mạch không có nút `EQ` phần cứng.
 - Với cấu hình `1.1` (Sub B&O + Mid `15W`), cần hướng dẫn người dùng:
   1. Đặt **LPF Sub ~ `90–120 Hz`** (kênh Trái) và **HPF Mid/Treble ~ `130–160 Hz`** (kênh Phải).

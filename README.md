@@ -132,9 +132,10 @@ Trong gói `Rename.rar` gồm `MV_AP82xx_BP10xx_PC_Tools_V2.2.11.exe`, `upgrade_
 ├── AGENTS.md                          # Hướng dẫn ngữ cảnh dành cho AI Agent (Antigravity)
 ├── README.md                          # Tài liệu tổng hợp đầy đủ của dự án
 ├── configs/
-│   ├── MS140v2_dynamic_eq.ini         # File cấu hình DSP gốc (ACPWorkbench V2.39.9)
-│   ├── BT_InfoConfig.ini              # File mẫu cấu hình MAC & Tên Bluetooth
-│   └── Template_BT_InfoConfig.ini     # File template cấu hình Bluetooth
+│   ├── MS140v2_dynamic_eq.ini                # File cấu hình DSP gốc (ACPWorkbench V2.39.9)
+│   ├── MS140v2_punchy_bass_sweet_vocal.ini   # Preset tùy biến Punchy Bass & Sweet Vocal (giữ nguyên phần cứng/chiết áp NS-140Ver2)
+│   ├── BT_InfoConfig.ini                     # File mẫu cấu hình MAC & Tên Bluetooth
+│   └── Template_BT_InfoConfig.ini            # File template cấu hình Bluetooth
 └── docs/
     └── images/
         └── Screenshot_7.png           # Ảnh hướng dẫn 3 bước đổi tên Bluetooth
