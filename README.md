@@ -135,6 +135,7 @@ Trong gói `Rename.rar` gồm `MV_AP82xx_BP10xx_PC_Tools_V2.2.11.exe`, `upgrade_
 │   ├── MS140v2_dynamic_eq.ini                # File cấu hình DSP gốc (ACPWorkbench V2.39.9)
 │   ├── MS140v2_punchy_bass_sweet_vocal.ini   # Preset tùy biến từ bản gốc (Punchy Bass & Sweet Vocal)
 │   ├── tba07.12.ini                          # File dump thực tế từ mạch của bạn (07/12/2026)
+│   ├── tba07.12_pioneer_bo_master.ini        # ★ Preset TỐT NHẤT cho B&O + Center Pioneer 6Ω 60W + Treble tụ 3.3µF
 │   ├── tba07.12_punchy_bass.ini              # Preset Bass căng, đánh chắc, gọn tiếng (giữ nguyên phần cứng tba07.12)
 │   ├── tba07.12_deep_bass_edm.ini            # Preset Nhạc Sàn / EDM / Remix (Deep Bass & Treble sáng)
 │   ├── tba07.12_bolero_sweet_vocal.ini       # Preset Bolero / Acoustic / Trữ tình (Giọng hát ngọt, êm)
