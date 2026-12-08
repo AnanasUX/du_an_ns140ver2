@@ -125,11 +125,25 @@ Trong gói `Rename.rar` gồm `MV_AP82xx_BP10xx_PC_Tools_V2.2.11.exe`, `upgrade_
 
 ---
 
+## 6. App điều chỉnh DSP trực tiếp (`app.py`)
+
+Dự án đã tích hợp sẵn ứng dụng Python thuần (không cần cài thư viện ngoài) giao tiếp trực tiếp với mạch NS-140Ver2 qua USB HID (theo giao thức `V2.39.3`):
+
+```bash
+python app.py
+```
+
+* **Tính năng chính:** Quét & kết nối USB `Nature Sounds`, chọn nhanh 1-click các preset trong `configs/`, kéo thanh trượt chỉnh trực tiếp Sub/Kick/Mid/Treble/HPF/Exciter/Gain/DRC (giữ nguyên 100% chiết áp mạch), gửi xuống loa nghe thử ngay hoặc bấm **Lưu vĩnh viễn vào Flash (3 lần)**.
+
+---
+
 ## Cấu trúc thư mục Repository
 
 ```text
 .
-├── AGENTS.md                          # Hướng dẫn ngữ cảnh dành cho AI Agent (Antigravity)
+├── app.py                                    # Ứng dụng GUI (Tkinter) chỉnh DSP & áp dụng preset trực tiếp qua USB
+├── dsp_protocol.py                           # Driver USB HID & giao thức MVSILICON V2.39.3
+├── AGENTS.md                                 # Hướng dẫn ngữ cảnh dành cho AI Agent (Antigravity)
 ├── README.md                          # Tài liệu tổng hợp đầy đủ của dự án
 ├── configs/
 │   ├── MS140v2_dynamic_eq.ini                # File cấu hình DSP gốc (ACPWorkbench V2.39.9)
