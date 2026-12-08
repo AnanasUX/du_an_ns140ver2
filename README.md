@@ -125,15 +125,11 @@ Trong gói `Rename.rar` gồm `MV_AP82xx_BP10xx_PC_Tools_V2.2.11.exe`, `upgrade_
 
 ---
 
-## 6. App điều chỉnh DSP trực tiếp (`app.py`)
+## 6. App điều chỉnh DSP trực tiếp (`app.py` trên PC & `NS140Ver2_DSP.apk` trên Android)
 
-Dự án đã tích hợp sẵn ứng dụng Python thuần (không cần cài thư viện ngoài) giao tiếp trực tiếp với mạch NS-140Ver2 qua USB HID (theo giao thức `V2.39.3`):
-
-```bash
-python app.py
-```
-
-* **Tính năng chính:** Quét & kết nối USB `Nature Sounds`, chọn nhanh 1-click các preset trong `configs/`, kéo thanh trượt chỉnh trực tiếp Sub/Kick/Mid/Treble/HPF/Exciter/Gain/DRC (giữ nguyên 100% chiết áp mạch), gửi xuống loa nghe thử ngay hoặc bấm **Lưu vĩnh viễn vào Flash (3 lần)**.
+* **Trên Windows (PC):** Nháy đúp `run_app.bat` hoặc chạy `python app.py` (không cần cài thư viện ngoài).
+* **Trên Android (USB OTG):** Cài đặt trực tiếp file **[`NS140Ver2_DSP.apk`](./NS140Ver2_DSP.apk)** (Android 7.0+ trở lên), cắm dây `USB/DSP` từ loa qua đầu chuyển **USB OTG** vào điện thoại, bấm **Quét & Kết nối loa qua USB OTG**.
+* **Tính năng chính:** Chọn nhanh 1-click các preset trong `configs/` (đã đóng gói sẵn bên trong APK), kéo thanh trượt chỉnh trực tiếp Sub/Kick/Mid/Treble/HPF/Exciter/Gain/DRC (giữ nguyên 100% chiết áp mạch), gửi xuống loa nghe thử ngay hoặc bấm **Lưu vĩnh viễn vào Flash (3 lần)**.
 
 ---
 
