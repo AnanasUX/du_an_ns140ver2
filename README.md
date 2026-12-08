@@ -133,7 +133,12 @@ Trong gói `Rename.rar` gồm `MV_AP82xx_BP10xx_PC_Tools_V2.2.11.exe`, `upgrade_
 ├── README.md                          # Tài liệu tổng hợp đầy đủ của dự án
 ├── configs/
 │   ├── MS140v2_dynamic_eq.ini                # File cấu hình DSP gốc (ACPWorkbench V2.39.9)
-│   ├── MS140v2_punchy_bass_sweet_vocal.ini   # Preset tùy biến Punchy Bass & Sweet Vocal (giữ nguyên phần cứng/chiết áp NS-140Ver2)
+│   ├── MS140v2_punchy_bass_sweet_vocal.ini   # Preset tùy biến từ bản gốc (Punchy Bass & Sweet Vocal)
+│   ├── tba07.12.ini                          # File dump thực tế từ mạch của bạn (07/12/2026)
+│   ├── tba07.12_punchy_bass.ini              # Preset Bass căng, đánh chắc, gọn tiếng (giữ nguyên phần cứng tba07.12)
+│   ├── tba07.12_deep_bass_edm.ini            # Preset Nhạc Sàn / EDM / Remix (Deep Bass & Treble sáng)
+│   ├── tba07.12_bolero_sweet_vocal.ini       # Preset Bolero / Acoustic / Trữ tình (Giọng hát ngọt, êm)
+│   ├── tba07.12_chill_night_flat.ini         # Preset Nghe nhỏ ban đêm / Cân bằng tự nhiên
 │   ├── BT_InfoConfig.ini                     # File mẫu cấu hình MAC & Tên Bluetooth
 │   └── Template_BT_InfoConfig.ini            # File template cấu hình Bluetooth
 └── docs/
