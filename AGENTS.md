@@ -7,7 +7,7 @@ Khi người dùng mở repository này trong **Antigravity** và hỏi về m�
 - **Thùng loa (Box):** Thể tích tổng **5 lít**, sử dụng ống thông hơi dải `3–6 lít` (thể tích rỗng thực tế sau khi trừ linh kiện khoảng `3.8–4.2 lít`).
 - **Hệ thống loa chế độ `1.1` (`J1–J4` mặt sau không hàn):**
   - **Kênh Trái (Sub):** 1 củ **B&O 2 coil (DVC)**. Khuyên đấu về `4 Ω` (coil `2+2 Ω` nối tiếp) hoặc `8 Ω` (coil `4+4 Ω` nối tiếp — ưu tiên hơn `2 Ω` vì TPA3156 ít bị bóp dòng, bass căng gọn hơn).
-  - **Kênh Phải (Mid/Treble):** 1 loa **Center Pioneer (`6 Ω, 60W`)** *(nâng cấp từ Mid AIRS 2.75" 4Ω 15W)* đặt trong **khoang kín riêng** + 1 **Treble ô tô (`4 Ω, 15W–20W`)** đấu song song qua **tụ phân tần `3.3 µF`** (~12.1 kHz).
+  - **Kênh Phải (Mid/Treble):** 1 loa **Center Pioneer (`6 Ω, 60W`)** *(nâng cấp từ Mid AIRS 2.75" 4Ω 15W)* đặt trong **khoang kín riêng** + 1 **Treble `10W 52mm`** đấu song song qua **tụ phân tần `3.3 µF`**.
 - **Preset khuyến nghị nhất:** [`configs/tba07.12_pioneer_bo_master.ini`](configs/tba07.12_pioneer_bo_master.ini) (xây dựng từ file thực tế [`configs/tba07.12.ini`](configs/tba07.12.ini), giữ nguyên 100% phần cứng/chiết áp mạch).
 - **Nguồn cấp:** `19V–24V DC`, dòng `5A–8A`.
 
